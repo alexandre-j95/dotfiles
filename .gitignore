@@ -1,0 +1,18 @@
+# macOS (just in case)
+.DS_Store
+
+# Vim / Neovim
+*.swp
+*.swo
+*~
+
+# Backup files
+*.bak
+*.old
+*.orig
+
+# Editor
+.vscode/
+
+# OS
+Thumbs.db
